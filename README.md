@@ -12,9 +12,12 @@
   <img src="https://img.shields.io/badge/Ano-2026-006400" alt="Ano 2026">
 </div>
 
+<div align="center">
+  <p><a href="https://annajsussai.github.io/ong_mdm/"><strong>🔗 Acesse o projeto</strong></a></p>
+</div>
+
 Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em HTML, CSS e JavaScript puros. Apresenta as ações humanitárias da organização, os projetos e missões em andamento, parcerias institucionais e os canais de doação e voluntariado.
 
-🔗 **Produção:** [annajsussai.github.io/ong_mdm](https://annajsussai.github.io/ong_mdm/)
 
 
 <div align="center">
