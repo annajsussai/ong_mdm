@@ -102,4 +102,4 @@ Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em 
 
 ---
 
-*Uso exclusivo da Associação Médicos do Mundo Brasil - São Paulo, SP (2026).*<div align="center">
+<p align="center"><em>Uso exclusivo da Associação Médicos do Mundo Brasil - São Paulo, SP (2026).</em></p>
