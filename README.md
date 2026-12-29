@@ -12,10 +12,6 @@
   <img src="https://img.shields.io/badge/Ano-2026-006400" alt="Ano 2026">
 </div>
 
----
-
-## Resumo do Projeto
-
 Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em HTML, CSS e JavaScript puros. Apresenta as ações humanitárias da organização, os projetos e missões em andamento, parcerias institucionais e os canais de doação e voluntariado.
 
 🔗 **Produção:** [annajsussai.github.io/ong_mdm](https://annajsussai.github.io/ong_mdm/)
@@ -27,32 +23,8 @@ Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em 
 
 <p align="center"><em>Homepage da landing page, com o hero principal e a navegação institucional.</em></p>
 
----
 
-## Seções do Site
-
-<div align="center">
-  <table>
-    <thead>
-      <tr><th width="30%">Seção</th><th width="70%">Conteúdo</th></tr>
-    </thead>
-    <tbody>
-      <tr><td><strong>Hero</strong></td><td>Imagem de destaque e chamada principal.</td></tr>
-      <tr><td><strong>Quem Somos</strong></td><td>Apresentação institucional da ONG.</td></tr>
-      <tr><td><strong>Nosso Trabalho</strong></td><td>Contadores animados com números de impacto.</td></tr>
-      <tr><td><strong>Projetos e Missões</strong></td><td>Principais frentes de atuação.</td></tr>
-      <tr><td><strong>Segurança das Equipes</strong></td><td>Parceria com o Insanos Moto Clube.</td></tr>
-      <tr><td><strong>Nossos Parceiros</strong></td><td>Carrossel de instituições parceiras.</td></tr>
-      <tr><td><strong>Seja Voluntário</strong></td><td>Canal de captação de voluntários.</td></tr>
-      <tr><td><strong>Doações Financeiras</strong></td><td>Dados bancários e chave PIX.</td></tr>
-      <tr><td><strong>Fale Conosco</strong></td><td>Formulário de contato.</td></tr>
-    </tbody>
-  </table>
-</div>
-
----
-
-## Funcionalidades Principais
+## 📃 Funcionalidades Principais
 
 <div align="center">
   <table>
@@ -72,9 +44,9 @@ Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em 
   </table>
 </div>
 
----
 
-## Tecnologias Utilizadas
+
+## 🛠️ Tecnologias Utilizadas
 
 <div align="center">
   <table>
@@ -92,9 +64,8 @@ Landing page institucional da **ONG Médicos do Mundo Brasil**, desenvolvida em 
   </table>
 </div>
 
----
 
-## Design & UX/UI
+## 🎨 Design & UX/UI
 
 ### Identidade Visual
 - Paleta institucional azul (`#003d82`) + vermelho (`#e63946`) da ONG
